@@ -36,7 +36,7 @@ mirror_of: pedroiff0/portfolio/README.md
 
 <div class="academic-nav-center">
 
-<span class="academic-nav-btn">Hub</span> <span class="academic-nav-counter">(8 de 10)</span>
+<span class="academic-nav-btn">Hub</span> <span class="academic-nav-counter">(9 de 11)</span>
 
 </div>
 

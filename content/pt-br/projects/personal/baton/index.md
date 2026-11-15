@@ -40,7 +40,7 @@ mirror_of: pedroiff0/baton/README.md
 
 <div class="academic-nav-center">
 
-<span class="academic-nav-btn">Hub</span> <span class="academic-nav-counter">(3 de 10)</span>
+<span class="academic-nav-btn">Hub</span> <span class="academic-nav-counter">(3 de 11)</span>
 
 </div>
 

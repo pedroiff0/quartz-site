@@ -34,7 +34,7 @@ mirror_of: pedroiff0/calculo-numerico/README.md
 
 <div class="academic-nav-center">
 
-<span class="academic-nav-btn">Hub</span> <span class="academic-nav-counter">(4 de 10)</span>
+<span class="academic-nav-btn">Hub</span> <span class="academic-nav-counter">(4 de 11)</span>
 
 </div>
 

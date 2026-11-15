@@ -28,13 +28,13 @@ mirror_of: pedroiff0/formularios/README.md
 
 <div class="academic-nav-side">
 
-<span class="academic-nav-btn">[[pt-br/projects/personal/devops-guide/index|← Guia de DevOps e Infraestrutura]]</span>
+<span class="academic-nav-btn">[[pt-br/projects/academic/elixo/index|← E-lixo: para onde vai a bateria depois…]]</span>
 
 </div>
 
 <div class="academic-nav-center">
 
-<span class="academic-nav-btn">Hub</span> <span class="academic-nav-counter">(6 de 10)</span>
+<span class="academic-nav-btn">Hub</span> <span class="academic-nav-counter">(7 de 11)</span>
 
 </div>
 

@@ -37,7 +37,7 @@ mirror_of: pedroiff0/awesome-skills/README.md
 
 <div class="academic-nav-center">
 
-<span class="academic-nav-btn">Hub</span> <span class="academic-nav-counter">(2 de 10)</span>
+<span class="academic-nav-btn">Hub</span> <span class="academic-nav-counter">(2 de 11)</span>
 
 </div>
 

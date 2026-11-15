@@ -37,16 +37,15 @@ body:has(.home-hero) article h1 { margin: 0.2rem 0 0.3rem; }
 @media (max-width: 768px) { .home-hero { margin-top: 0; padding: 1rem; border-radius: 16px; } .home-hero .hh-head { font-size: 1.15rem; } .astronomy-qrcode-card { display: none; } .lang-carousel { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; margin: 1rem 0; } .lang-slide { max-width: none; padding: 0.7rem 0.5rem; } .lang-slide img { max-width: 64px; } .lang-slide-note { display: none; } }
 </style>
 <div class="home-hero">
-  <p class="hh-kicker">SAB 2026 · Natal, RN · 25/10/2026 a 30/10/2026</p>
-  <p class="hh-head">Veio pelo QR code do banner? Comece por aqui.</p>
-  <p class="hh-sub">Came from the poster QR code? Start here.</p>
+  <p class="hh-kicker">Em construção · IFF Bom Jesus do Itabapoana · apresentação em 18/11/2026</p>
+  <p class="hh-head">Para onde vai a bateria depois de usada?</p>
+  <p class="hh-sub">Where does a battery go after it is used?</p>
   <div class="hh-list">
-    <div class="hh-row is-primary"><a class="hh-main" href="/pt-br/media/2026/sab/">SAB 2026: o evento e o que apresentei<small>The event and my poster</small></a><span class="hh-lang"><a class="is-active" href="/pt-br/media/2026/sab/" hreflang="pt-BR">PT-BR</a><a href="/en/media/2026/sab/" hreflang="en">EN</a></span></div>
-    <div class="hh-row"><a class="hh-main" href="/pt-br/research/deteccao-de-anomalias-iff-2025">Pesquisa: detecção de anomalias, 2025 a 2026<small>The research behind the poster</small></a><span class="hh-lang"><a class="is-active" href="/pt-br/research/deteccao-de-anomalias-iff-2025" hreflang="pt-BR">PT-BR</a><a href="/en/research/deteccao-de-anomalias-iff-2025" hreflang="en">EN</a></span></div>
-    <div class="hh-row"><a class="hh-main" href="https://anomaly.phrandrade.com">Painel interativo do mapa t-SNE<small>Interactive t-SNE map (PT/EN)</small></a></div>
+    <div class="hh-row is-primary"><a class="hh-main" href="/pt-br/projects/academic/elixo">E-lixo: a proposta de um ponto de entrega no IFF<small>E-waste: a drop-off point proposal at IFF</small></a><span class="hh-lang"><a class="is-active" href="/pt-br/projects/academic/elixo" hreflang="pt-BR">PT-BR</a></span></div>
+    <div class="hh-row"><a class="hh-main" href="/pt-br/projects/academic/elixo#o-que-você-pode-fazer-hoje">O que fazer com a bateria velha de casa<small>What to do with the old battery at home</small></a></div>
   </div>
-  <p class="hh-note">No painel você pode deixar seu nome na lista de quem passou pelo pôster. Como ele foi feito: <a href="/pt-br/projects/academic/anomaly-viewer">leia aqui</a>.<br />In the panel you can leave your name on the poster visitors list. How it was built: <a href="/en/projects/academic/anomaly-viewer">read here</a>.</p>
-  <p class="hh-note">O painel interativo é temporário e será desativado após a SAB. Para mais informações, escreva para <a href="mailto:pedroiff0@gmail.com">pedroiff0@gmail.com</a>.<br />The interactive panel is temporary and will be shut down after SAB. For more information, contact <a href="mailto:pedroiff0@gmail.com">pedroiff0@gmail.com</a>.</p>
+  <p class="hh-note">Projeto em grupo da disciplina Filosofia da Ciência e Tecnologia. O ponto de entrega ainda não existe: por enquanto, não leve baterias ao IFF.<br />Group project for the course Philosophy of Science and Technology. The drop-off point does not exist yet: for now, please do not bring batteries to IFF.</p>
+  <p class="hh-note">Dúvidas: <a href="mailto:pedroiff0@gmail.com">pedroiff0@gmail.com</a>.</p>
 </div>
 
 # Pedro H. R. de Andrade

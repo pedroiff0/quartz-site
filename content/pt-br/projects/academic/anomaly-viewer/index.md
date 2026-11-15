@@ -35,7 +35,7 @@ resource-sync: false
 
 <div class="academic-nav-center">
 
-<span class="academic-nav-btn">Hub</span> <span class="academic-nav-counter">(1 de 10)</span>
+<span class="academic-nav-btn">Hub</span> <span class="academic-nav-counter">(1 de 11)</span>
 
 </div>
 

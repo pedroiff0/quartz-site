@@ -37,7 +37,7 @@ mirror_of: pedroiff0/meu-setup/README.md
 
 <div class="academic-nav-center">
 
-<span class="academic-nav-btn">Hub</span> <span class="academic-nav-counter">(7 de 10)</span>
+<span class="academic-nav-btn">Hub</span> <span class="academic-nav-counter">(8 de 11)</span>
 
 </div>
 
