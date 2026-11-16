@@ -2,7 +2,7 @@
 publish: true
 title: "E-lixo: para onde vai a bateria depois de usada?"
 created: 2026-11-11T13:00:00-03:00
-modified: 2026-11-15T14:50:00-03:00
+modified: 2026-11-15T14:55:15-03:00
 tags:
   - projeto
   - publico
