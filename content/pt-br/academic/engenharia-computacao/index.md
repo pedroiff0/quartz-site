@@ -26,7 +26,7 @@ resource-sync: false
 Bem-vindo ao portal completo da matriz curricular, ementário, fluxo de períodos e mapeamento de dependências (*trancas*) do curso de **Bacharelado em Engenharia de Computação** do **Instituto Federal Fluminense (IFF) — Campus Bom Jesus do Itabapoana**.
 
 - Origem: [[pt-br/academic/index|Hub Acadêmico]]
-- Kanban do Curso: Kanban EngComp
+- Kanban do Curso: *Kanban EngComp*
 
 ---
 
@@ -71,9 +71,9 @@ Bem-vindo ao portal completo da matriz curricular, ementário, fluxo de período
 
 > [!info]  Sistema Acadêmico IFF & Recursos Centrais
 > **Plataforma Integrada de Gestão Curricular**
-> -  **[Mapeamento de Trancas Diretas & Recursivas](#-mapeamento-completo-de-trancas-e-dependências-curriculares)** — *Fluxogramas visuais em Mermaid, cadeias críticas e fecho transitivo.*
-> -  **[Matriz Curricular dos 10 Períodos](#-matriz-curricular-geral-90-disciplinas)** — *Grade completa com cargas horárias e componentes obrigatórios/eletivos.*
-> -  **[Documentos Oficiais & Ementário Completo](#-fontes-documentos-oficiais--materiais-de-apoio)** — *PPC Completo, relatórios e ementas originais arquivados em materiais.*
+> -  **[[#Mapeamento Completo de Trancas e Dependências Curriculares|Mapeamento de Trancas Diretas & Recursivas]]** — *Fluxogramas visuais em Mermaid, cadeias críticas e fecho transitivo.*
+> -  **[[#Matriz Curricular Geral (90 Disciplinas)|Matriz Curricular dos 10 Períodos]]** — *Grade completa com cargas horárias e componentes obrigatórios/eletivos.*
+> -  **[[#Fontes, Documentos Oficiais & Materiais de Apoio|Documentos Oficiais & Ementário Completo]]** — *PPC Completo, relatórios e ementas originais arquivados em materiais.*
 > -  **[Repositório no GitHub (Sistema Acadêmico)](https://github.com/pedroiff0/sistema-academico)** — *Código-fonte, APIs e scripts de extração.*
 > -  **[Aplicação Online em Produção](https://planck.dwelf-bull.ts.net)** — *Acesse o sistema em execução no servidor `planck.dwelf-bull.ts.net`.*
 
@@ -799,7 +799,7 @@ Relatório gerado automaticamente: para cada disciplina, lista as disciplinas qu
 
 Todos os arquivos fonte, projeto pedagógico do curso (PPC), matrizes brutas e certificados estão organizados de forma não-pública na pasta de materiais:
 
--  **PPC Completo de Engenharia de Computação & Ementário** — *Documento oficial de criação e reconhecimento do curso.*
--  **Mapeamento de Docentes e Disciplinas**
--  **Relatório Detalhado de Dependências**
--  **Certificados e Documentos Históricos**
+-  ***PPC Completo de Engenharia de Computação & Ementário (arquivo indisponível)*** — *Documento oficial de criação e reconhecimento do curso.*
+-  ***Mapeamento de Docentes e Disciplinas (arquivo indisponível)***
+-  ***Relatório Detalhado de Dependências (arquivo indisponível)***
+-  ***Certificados e Documentos Históricos (arquivo indisponível)***

@@ -59,8 +59,8 @@ resource-sync: false
 > -  **[[pt-br/academic/engenharia-computacao/2-periodo/fisica-experimental-i|Física Experimental I]]** (`60h` · Núcleo Básico)
 
 > [!tip]  Documentos e Horários Institucionais
-> -  **Horário das Aulas em PDF**
-> -  **Projeto Pedagógico do Curso (PPC)**
+> -  ***Horário das Aulas em PDF (arquivo indisponível)***
+> -  ***Projeto Pedagógico do Curso (PPC) (arquivo indisponível)***
 
 ## Carrossel de Disciplinas do Período
 

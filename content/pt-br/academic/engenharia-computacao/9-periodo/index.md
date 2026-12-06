@@ -57,8 +57,8 @@ resource-sync: false
 > -  **[[pt-br/academic/engenharia-computacao/9-periodo/direito-etica-e-cidadania|Direito, Ética e Cidadania]]** (`80h` · Núcleo Humanas)
 
 > [!tip]  Documentos e Horários Institucionais
-> -  **Horário das Aulas em PDF**
-> -  **Projeto Pedagógico do Curso (PPC)**
+> -  ***Horário das Aulas em PDF (arquivo indisponível)***
+> -  ***Projeto Pedagógico do Curso (PPC) (arquivo indisponível)***
 
 ## Carrossel de Disciplinas do Período
 

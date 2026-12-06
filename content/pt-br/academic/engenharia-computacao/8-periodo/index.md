@@ -58,8 +58,8 @@ resource-sync: false
 > -  **[[pt-br/academic/engenharia-computacao/8-periodo/seguranca-e-higiene-do-trabalho|Segurança e Higiene do Trabalho]]** (`60h` · Núcleo Humanas)
 
 > [!tip]  Documentos e Horários Institucionais
-> -  **Horário das Aulas em PDF**
-> -  **Projeto Pedagógico do Curso (PPC)**
+> -  ***Horário das Aulas em PDF (arquivo indisponível)***
+> -  ***Projeto Pedagógico do Curso (PPC) (arquivo indisponível)***
 
 ## Carrossel de Disciplinas do Período
 

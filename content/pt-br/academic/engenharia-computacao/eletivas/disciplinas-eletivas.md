@@ -62,8 +62,8 @@ resource-sync: false
 > -  **[[pt-br/academic/engenharia-computacao/eletivas/sociedade-e-tecnologia|Sociedade e Tecnologia]]** (`60h` · Núcleo Eletiva)
 
 > [!tip]  Documentos e Horários Institucionais
-> -  **Horário das Aulas em PDF**
-> -  **Projeto Pedagógico do Curso (PPC)**
+> -  ***Horário das Aulas em PDF (arquivo indisponível)***
+> -  ***Projeto Pedagógico do Curso (PPC) (arquivo indisponível)***
 
 ## Carrossel de Disciplinas do Período
 

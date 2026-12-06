@@ -58,8 +58,8 @@ resource-sync: false
 > -  **Anotações da Disciplina** (`60h` · Núcleo Humanas)
 
 > [!tip]  Documentos e Horários Institucionais
-> -  **Horário das Aulas em PDF**
-> -  **Projeto Pedagógico do Curso (PPC)**
+> -  ***Horário das Aulas em PDF (arquivo indisponível)***
+> -  ***Projeto Pedagógico do Curso (PPC) (arquivo indisponível)***
 
 ## Carrossel de Disciplinas do Período
 
