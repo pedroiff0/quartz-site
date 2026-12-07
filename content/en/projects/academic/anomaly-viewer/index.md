@@ -2,7 +2,7 @@
 publish: true
 title: Interactive Anomaly Detection Panel (Anomaly Viewer)
 created: 2026-10-28T08:20:00-03:00
-modified: 2026-11-10T13:52:35-03:00
+modified: 2026-12-06T18:52:03-03:00
 published: 2026-10-28T08:20:00-03:00
 tags:
   - projeto
@@ -102,5 +102,5 @@ The maps in the panel come from a separate processing program, designed to run i
 
 - [[en/research/deteccao-de-anomalias-iff-2025/index|Spectral Anomaly Detection in Stars (GALAH DR4)]]: the research behind the panel
 - [[en/media/2026/sab/index|XLIX RASAB (2026)]]: the event where the panel was presented
-- [[pt-br/projects/academic/spectraviewer/index|SpectraViewer]]: another GALAH DR4 spectrum viewer
+- SpectraViewer: another GALAH DR4 spectrum viewer
 - Origin: Public Site

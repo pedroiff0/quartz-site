@@ -5,7 +5,7 @@ aliases:
   - Pesquisas Hub
   - Central de Pesquisas
 created: '2026-09-30T11:59:00-03:00'
-modified: 2026-11-10T13:52:36-03:00
+modified: 2026-12-06T19:17:15-03:00
 tags:
   - pesquisa
   - astronomia
@@ -52,27 +52,43 @@ resource-sync: false
 
 # Hub Central de Pesquisas Científicas
 
-Repositório de projetos de iniciação científica, bolsas de pesquisa, astrofísica, astronomia observacional e journal clubs.
+Mapa das pesquisas, projetos de extensão e journal clubs do IFF. Cada linha leva à nota principal; o que está dentro de cada pesquisa segue a mesma estrutura (veja o fim da página).
 
 - Origem: [[pt-br/academic/index|Hub Acadêmico]]
 
 ---
 
-## Linhas de Pesquisa Ativas & Históricas
+## Mapa
 
-- [[pt-br/research/deteccao-de-anomalias-iff-2025/index|Detecção de Anomalias em Estrelas (GALAH DR4)]] — Projeto principal de iniciação científica.
-- Journal Club — MWBR — Milky Way Bulge Run e simulações N-corpos.
-- Domo IFF 2026 — Planetário e divulgação científica.
-- ReLaTeX Classe IFF 2026 — Padronização de modelos ABNT.
-- Computação Aplicada à Astrofísica (IFF 2026) — Ensino, pesquisa e extensão: Computação para alunos de fora da área.
-- Formulários Animados (IFF 2026) — Ensino: vídeos de deduções no estilo 3Blue1Brown (Manim + VoiceStudio).
-- Satélites IFF 2024 — Rastreamento de satélites e telecomunicações.
-- MOBFOG Maker IFF 2023 — Foguetemodelismo e sensores.
-- Matéria Escura IFF 2022 — Curvas de rotação galáctica.
+| Pesquisa | Tipo | Ano | Foco |
+|---|---|---|---|
+| Detecção de Anomalias em Estrelas (GALAH DR4) | Iniciação científica | 2025 | Projeto principal: anomalias espectrais em estrelas da vizinhança solar |
+| Satélites IFF 2024 | Iniciação científica | 2024 | Impacto de constelações de satélites em observações astronômicas |
+| MOBFOG Maker IFF 2023 | Iniciação científica | 2023 | Foguetemodelismo e sensores |
+| Matéria Escura IFF 2022 | Iniciação científica | 2022 | Curvas de rotação galáctica e choques extragalácticos |
+| ReLaTeX Classe IFF 2026 | Ferramenta | 2026 | Classe LaTeX e padronização de trabalhos acadêmicos |
+| Domo IFF 2026 | Extensão | 2026 | Planetário e divulgação científica |
+| Computação Aplicada à Astrofísica | Ensino, pesquisa e extensão | 2026 | Computação para alunos de fora da área |
+| Formulários Animados | Ensino | 2026 | Vídeos de deduções no estilo 3Blue1Brown (Manim e VoiceStudio) |
+| Journal Clubs | Estudo em grupo | contínuo | MWBR (Milky Way Bulge Run e N-corpos) e ENGCOMP |
 
 ---
 
-## Registros de Pesquisa
+## Estrutura de cada pesquisa
+
+```
+<pesquisa>/
+  <pesquisa>.md     nota principal (ficha da pesquisa)
+  anotacoes/        todas as notas de trabalho, em subpastas por assunto quando houver muitas
+  meetings/         atas de reunião
+  papers/           notas de artigos
+```
+
+Os journal clubs têm a mesma divisão por clube, mais `dashboard` e a nota `journal-club-*` de cada um. Não há pasta `notes/` nem `arquivos/`: notas antigas ficam em `08-arquivos/`.
+
+---
+
+## Registros recentes
 
 <div class="dv-table">
 

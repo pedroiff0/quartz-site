@@ -30,19 +30,19 @@ mirror_of: pedroiff0/portfolio/README.md
 
 <div class="academic-nav-side">
 
-<span class="academic-nav-btn">[[pt-br/projects/personal/meu-setup/index|← meu-setup]]</span>
+<span class="academic-nav-btn">[[pt-br/projects/personal/formularios/index|← Formulários]]</span>
 
 </div>
 
 <div class="academic-nav-center">
 
-<span class="academic-nav-btn">Hub</span> <span class="academic-nav-counter">(9 de 11)</span>
+<span class="academic-nav-btn">Hub</span> <span class="academic-nav-counter">(5 de 5)</span>
 
 </div>
 
 <div class="academic-nav-side">
 
-<span class="academic-nav-btn">[[pt-br/projects/professional/projeto-profissional/index|Projeto Profissional (template) →]]</span>
+<span class="academic-nav-btn is-disabled">Fim →</span>
 
 </div>
 
@@ -209,10 +209,10 @@ npm test
 
 ## Roadmap
 
-- [x] Página única com seis idiomas e tema claro e escuro
-- [x] Tradução por trecho e tours em vídeo
-- [ ] Prévias dos currículos regeneradas automaticamente a cada mudança
-- [ ] Mais eventos na linha do tempo
+- Página única com seis idiomas e tema claro e escuro
+- Tradução por trecho e tours em vídeo
+- Prévias dos currículos regeneradas automaticamente a cada mudança
+- Mais eventos na linha do tempo
 
 ## Como contribuir
 

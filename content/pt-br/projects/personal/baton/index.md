@@ -34,19 +34,19 @@ mirror_of: pedroiff0/baton/README.md
 
 <div class="academic-nav-side">
 
-<span class="academic-nav-btn">[[pt-br/projects/personal/awesome-skills/index|← awesome-skills]]</span>
+<span class="academic-nav-btn">[[pt-br/projects/academic/anomaly-viewer/index|← Painel interativo de Detecção de Anomal…]]</span>
 
 </div>
 
 <div class="academic-nav-center">
 
-<span class="academic-nav-btn">Hub</span> <span class="academic-nav-counter">(3 de 11)</span>
+<span class="academic-nav-btn">Hub</span> <span class="academic-nav-counter">(2 de 5)</span>
 
 </div>
 
 <div class="academic-nav-side">
 
-<span class="academic-nav-btn">[[pt-br/projects/academic/calculo-numerico/index|Cálculo Numérico →]]</span>
+<span class="academic-nav-btn">[[pt-br/projects/academic/elixo/index|E-lixo: para onde vai a bateria depois… →]]</span>
 
 </div>
 
@@ -188,10 +188,10 @@ BATON_BACKEND=log BATON_OVERLAY=log python3 baton.py --sem-abrir
 
 Estado atual: **ativo**. A camada do macOS e o Windows ainda dependem de teste em máquina real; Wayland nativo não permite enviar teclas (use sessão X11).
 
-- [x] Modo externo, modo tela, notas, zoom e relay
-- [x] Pacote portátil para Windows e pen-drive multi-sistema
-- [ ] Validar a camada de desenho no macOS e no Windows
-- [ ] Suporte a Wayland nativo
+- Modo externo, modo tela, notas, zoom e relay
+- Pacote portátil para Windows e pen-drive multi-sistema
+- Validar a camada de desenho no macOS e no Windows
+- Suporte a Wayland nativo
 
 ## Como contribuir
 

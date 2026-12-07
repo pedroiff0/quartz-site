@@ -157,5 +157,5 @@ Navegue interativamente pelas disciplinas deste bloco letivo:
 
 ## Pendências do período
 
-- [ ] Marcar como "Sem aula" as aulas do 6º período canceladas (Mostra, provas e feriados) e anotar as aulas vazias (50 de 78 já ocorridas em 03/11/2026, a maioria em Compiladores, Filosofia e POO I)
-- [ ] Decidir se `date:` deve existir nas notas de atividade (7 sem o campo em Banco de Dados, Filosofia e ASOO; Pedro disse em 10/11/2026 que não deveria existir) e ajustar as consultas das disciplinas
+- [ ] Marcar como "Sem aula" as aulas do 6º período canceladas (Mostra, provas e feriados) e anotar as aulas vazias (50 de 78 já ocorridas em 03/11/2026, a maioria em Compiladores, Filosofia e POO I) ⏳ 2026-12-08 📅 2026-12-15
+- [ ] Decidir se `date:` deve existir nas notas de atividade (7 sem o campo em Banco de Dados, Filosofia e ASOO; Pedro disse em 10/11/2026 que não deveria existir) e ajustar as consultas das disciplinas ⏳ 2026-12-08 📅 2026-12-15

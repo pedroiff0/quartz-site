@@ -34,13 +34,13 @@ mirror_of: pedroiff0/formularios/README.md
 
 <div class="academic-nav-center">
 
-<span class="academic-nav-btn">Hub</span> <span class="academic-nav-counter">(7 de 11)</span>
+<span class="academic-nav-btn">Hub</span> <span class="academic-nav-counter">(4 de 5)</span>
 
 </div>
 
 <div class="academic-nav-side">
 
-<span class="academic-nav-btn">[[pt-br/projects/personal/meu-setup/index|meu-setup →]]</span>
+<span class="academic-nav-btn">[[pt-br/projects/personal/portfolio/index|Portfólio →]]</span>
 
 </div>
 
@@ -203,9 +203,9 @@ Um capítulo por arquivo, notação do preâmbulo em `latexconfig/` e um parágr
 
 Estado atual: **ativo**. Faltam capítulos das disciplinas dos próximos períodos.
 
-- [x] Cálculo e Física com build por capítulo
-- [x] CI que compila todos os capítulos
-- [ ] Novas disciplinas
+- Cálculo e Física com build por capítulo
+- CI que compila todos os capítulos
+- Novas disciplinas
 
 ## Como citar
 

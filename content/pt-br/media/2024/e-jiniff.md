@@ -2,7 +2,7 @@
 publish: true
 title: e-JINIFF
 created: '2024-08-23T13:04:00-03:00'
-modified: 2026-11-10T13:52:36-03:00
+modified: 2026-12-06T14:13:59-03:00
 tags:
   - midia
 cssclasses:
@@ -49,13 +49,13 @@ resource-sync: false
 # e-JINIFF
 
 > [!note] Resumo
-> Organizei a equipe de e-sports do campus Bom Jesus do Itabapoana na etapa institucional dos Jogos Eletrônicos da Rede Federal — 1º lugar em Valorant, 3º em Free Fire.
+> Representei o campus Bom Jesus do Itabapoana com a equipe de e-sports na etapa institucional dos Jogos Eletrônicos da Rede Federal — 1º lugar em Valorant, 3º em Free Fire.
 
 ## Sobre o evento
 
 Página dedicada à etapa institucional do **e-JINIFF 2024 (Jogos Eletrônicos da Rede Federal)**, organizada pelo Campus Cabo Frio com a participação de várias unidades do IFF, em agosto de 2024.
 
-Fui organizador da equipe do campus Bom Jesus do Itabapoana, que competiu em cinco modalidades de e-sports (além de um torneio de xadrez). Conquistamos o **1º lugar em Valorant**, com o Marcus Vinicius (Curso Técnico em Informática), e o **3º lugar em Free Fire**. Também participamos de League of Legends, embora nenhuma vitória. A ideia agora é expandir os e-sports no campus com projetos de treino e um torneio próprio na Semana de Computação.
+Fui o representante do campus Bom Jesus do Itabapoana, cuja equipe competiu em cinco modalidades de e-sports (além de um torneio de xadrez). Conquistamos o **1º lugar em Valorant**, com o Marcus Vinicius (Curso Técnico em Informática), e o **3º lugar em Free Fire**. Também participamos de League of Legends, embora nenhuma vitória. A ideia agora é expandir os e-sports no campus com projetos de treino e um torneio próprio na Semana de Computação.
 
 > [!note] Opinião
 > Apesar do caos dos jogos, foi interessante ver que a comunidade também se interessa por jogos eletrônicos! Infelizmente por falta de suporte não levamos a participação à diante, mas foi uma boa experiência!

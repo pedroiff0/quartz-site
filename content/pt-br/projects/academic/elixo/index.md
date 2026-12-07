@@ -17,6 +17,38 @@ release_date: 2026-11-15
 resource-sync: true
 ---
 
+<div class="academic-nav-container">
+
+<div class="academic-nav-breadcrumb">
+
+<span>Projetos Públicos</span> <span class="academic-nav-sep">/</span> <span>Elixo</span> <span class="academic-nav-sep">/</span> <span class="academic-nav-current-leaf">E-lixo: para onde vai a bateria depois de usada?</span>
+
+</div>
+
+<div class="academic-nav-controls">
+
+<div class="academic-nav-side">
+
+<span class="academic-nav-btn">[[pt-br/projects/personal/baton/index|← Baton]]</span>
+
+</div>
+
+<div class="academic-nav-center">
+
+<span class="academic-nav-btn">Hub</span> <span class="academic-nav-counter">(3 de 5)</span>
+
+</div>
+
+<div class="academic-nav-side">
+
+<span class="academic-nav-btn">[[pt-br/projects/personal/formularios/index|Formulários →]]</span>
+
+</div>
+
+</div>
+
+</div>
+
 - Origem: Site Público
 
 # E-lixo: para onde vai a bateria depois de usada?
@@ -217,5 +249,5 @@ O projeto se conecta aos ODS 3 (saúde e bem-estar), 4 (educação de qualidade)
 - [[resource/projetos/site-publico/elixo/slides-elixo-versao-atual.pdf|Slides (PDF)]]
 
 %%
-Controle de publicação (comporta `elixo` em 99-meta/scripts/sitesync-map.yaml): nada desta página vai ao site antes de a tag `esboco` sair e de chegar 15/12/2026 (`release_date`). Nessa data, sozinho: a nota é publicada, o bloco DOCS acima vira a seção "Relatório e slides" com os dois PDFs (versão atual em 04-recursos/01-projetos/site-publico/elixo/; atualize-os antes), o aviso da home do site é trocado pelo do e-lixo e os ui.qr* do portfólio também. Projetos de origem no ReLaTeX: relatório 6ae0c37a60fe406e94f85a8e, slides 6ae8b6763e98cb90a4837a4b, roteiro 6aeb48b31a6eae45649059a5.
+Controle de publicação (comporta `elixo` em 99-meta/02-scripts/sitesync-map.yaml): nada desta página vai ao site antes de a tag `esboco` sair e de chegar 15/12/2026 (`release_date`). Nessa data, sozinho: a nota é publicada, o bloco DOCS acima vira a seção "Relatório e slides" com os dois PDFs (versão atual em 04-recursos/01-projetos/site-publico/elixo/; atualize-os antes), o aviso da home do site é trocado pelo do e-lixo e os ui.qr* do portfólio também. Projetos de origem no ReLaTeX: relatório 6ae0c37a60fe406e94f85a8e, slides 6ae8b6763e98cb90a4837a4b, roteiro 6aeb48b31a6eae45649059a5.
 %%
