@@ -4,7 +4,7 @@ title: Sobre Mí
 aliases:
   - Inicio
 created: '2026-07-18T20:34:00-03:00'
-modified: 2026-11-10T13:52:36-03:00
+modified: 2026-12-06T20:04:13-03:00
 tags:
   - pessoal
   - sobre-mim

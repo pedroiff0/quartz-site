@@ -6,7 +6,7 @@ discipline: Resumo Geral
 content: Panorama de tudo o que foi visto na Escola de Inverno do Observatório Nacional (ON) 2026
 instructor:
 created: 2026-07-22 13:34
-modified: 2026-11-10T13:52:36-03:00
+modified: 2026-12-06T20:05:47-03:00
 tags:
   - escola-de-inverno-on
   - resumo

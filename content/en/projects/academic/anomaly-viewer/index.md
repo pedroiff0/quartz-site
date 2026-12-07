@@ -2,7 +2,7 @@
 publish: true
 title: Interactive Anomaly Detection Panel (Anomaly Viewer)
 created: 2026-10-28T08:20:00-03:00
-modified: 2026-12-06T18:52:03-03:00
+modified: 2026-12-06T20:04:12-03:00
 published: 2026-10-28T08:20:00-03:00
 tags:
   - projeto

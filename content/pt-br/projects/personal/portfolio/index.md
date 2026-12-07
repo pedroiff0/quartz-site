@@ -2,7 +2,7 @@
 publish: true
 title: Portfólio
 created: '2026-08-08T13:04:00-03:00'
-modified: 2026-11-11T16:07:46-03:00
+modified: 2026-12-06T22:14:46-03:00
 tags:
 - portfolio
 - pagina-unica

@@ -2,7 +2,7 @@
 publish: true
 title: Recomendações
 created: '2026-09-07T16:47:01-03:00'
-modified: 2026-11-10T13:52:36-03:00
+modified: 2026-12-06T20:04:13-03:00
 tags:
   - pessoal
 icon: lucide-user

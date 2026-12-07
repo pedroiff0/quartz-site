@@ -2,7 +2,7 @@
 publish: true
 title: Detecção de Anomalias Espectrais em Estrelas da Vizinhança Solar
 created: 2026-09-19T13:18:29-03:00
-modified: 2026-11-10T13:52:36-03:00
+modified: 2026-12-06T20:09:23-03:00
 tags:
   - pesquisa
   - academico

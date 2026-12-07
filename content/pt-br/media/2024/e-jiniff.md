@@ -2,7 +2,7 @@
 publish: true
 title: e-JINIFF
 created: '2024-08-23T13:04:00-03:00'
-modified: 2026-12-06T14:13:59-03:00
+modified: 2026-12-06T20:04:13-03:00
 tags:
   - midia
 cssclasses:

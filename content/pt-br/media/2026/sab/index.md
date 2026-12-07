@@ -2,7 +2,7 @@
 publish: true
 title: XLIX RASAB
 created: 2026-07-18T13:34:00-03:00
-modified: 2026-12-06T14:40:41-03:00
+modified: 2026-12-06T20:04:13-03:00
 tags:
   - midia
   - evento

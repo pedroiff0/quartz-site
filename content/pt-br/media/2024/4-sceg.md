@@ -2,7 +2,7 @@
 publish: true
 title: 4ª SCEG 2024
 created: '2024-10-22T13:04:00-03:00'
-modified: 2026-11-10T13:52:36-03:00
+modified: 2026-12-06T20:04:13-03:00
 tags:
   - midia
 cssclasses:

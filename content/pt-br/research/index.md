@@ -5,7 +5,7 @@ aliases:
   - Pesquisas Hub
   - Central de Pesquisas
 created: '2026-09-30T11:59:00-03:00'
-modified: 2026-12-06T19:17:15-03:00
+modified: 2026-12-06T20:04:13-03:00
 tags:
   - pesquisa
   - astronomia
