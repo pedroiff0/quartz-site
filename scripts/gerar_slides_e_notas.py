@@ -305,7 +305,7 @@ def pptx_clean(text):
     return text
 
 def extract_slides_from_md(num_str):
-    pattern = f"/home/pedro/Repositorios/pessoal/quartz-site/content/pt-br/academic/courses/latex/aula-{num_str}-*.md"
+    pattern = f"/home/pedro/Repositorios/01-projetos/pessoal/quartz-site/content/pt-br/academic/courses/latex/aula-{num_str}-*.md"
     files = glob.glob(pattern)
     if not files: return [{"title": "Conteúdo indisponível", "items": ["Arquivo MD não encontrado."]}]
     with open(files[0], 'r', encoding='utf-8') as f: content = f.read()
@@ -746,7 +746,7 @@ def main():
     for d in [dir_slides_latex, dir_slides_pptx, dir_notes_latex, dir_thumbs, dir_qrcodes]:
         os.makedirs(d, exist_ok=True)
         
-    cls_slide_dir = "/home/pedro/Repositorios/latex/modelos/slide-mostra"
+    cls_slide_dir = "/home/pedro/Repositorios/08-arquivos/latex-modelos/slide-mostra"
     pptx_template_branco = "/home/pedro/Downloads/slides/Slides_Artigo_MWBR_16_9_Institucional_IFF_Branco.pptx"
     pptx_template_preto = "/home/pedro/Downloads/slides/Slides_Artigo_MWBR_16_9_Institucional_IFF_Preto.pptx"
     

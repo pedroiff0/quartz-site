@@ -6,11 +6,11 @@ import datetime
 
 hl_eng = '/home/pedro/hardcore-life/02-areas/academico/iff-engenharia-de-computacao'
 hl_materiais = os.path.join(hl_eng, '_materiais')
-qs_eng = '/home/pedro/Repositorios/pessoal/quartz-site/content/pt-br/academic/engenharia-computacao'
-qs_disciplinas = '/home/pedro/Repositorios/pessoal/quartz-site/content/resource/areas/academico/disciplinas'
+qs_eng = '/home/pedro/Repositorios/01-projetos/pessoal/quartz-site/content/pt-br/academic/engenharia-computacao'
+qs_disciplinas = '/home/pedro/Repositorios/01-projetos/pessoal/quartz-site/content/resource/areas/academico/disciplinas'
 
 hl_escola = '/home/pedro/hardcore-life/04-recursos/cursos/escola-de-inverno-on'
-qs_escola = '/home/pedro/Repositorios/pessoal/quartz-site/content/pt-br/academic/courses/escolainverno'
+qs_escola = '/home/pedro/Repositorios/01-projetos/pessoal/quartz-site/content/pt-br/academic/courses/escolainverno'
 
 EXCLUDED_DIR_NAMES = {
     '_materiais',
@@ -529,7 +529,7 @@ def transform_markdown_file(file_path: str):
     # 2.5 Copiar anexos e imagens coladas (Pasted image) do cofre automaticamente
     pasted_images = re.findall(r'!\[\[(pasted[ -]image[^\]|]+)\]\]', content, flags=re.IGNORECASE)
     vault_attachments = '/home/pedro/hardcore-life/04-recursos/99-meta-assets/imagens'
-    assets_dest = '/home/pedro/Repositorios/pessoal/quartz-site/content/assets'
+    assets_dest = '/home/pedro/Repositorios/01-projetos/pessoal/quartz-site/content/assets'
     for img_name in pasted_images:
         src_img = os.path.join(vault_attachments, img_name)
         dst_img = os.path.join(assets_dest, img_name)
@@ -782,36 +782,36 @@ if __name__ == '__main__':
 
     print('\n=== 🔄 SINCRONIZANDO NOTAS DO COFRE (Escola de Inverno) PARA O QUARTZ-SITE ===')
     hl_escola = '/home/pedro/hardcore-life/04-recursos/02-areas/academico/cursos/escola-de-inverno-on'
-    qs_escola = '/home/pedro/Repositorios/pessoal/quartz-site/content/pt-br/academic/courses/escolainverno'
+    qs_escola = '/home/pedro/Repositorios/01-projetos/pessoal/quartz-site/content/pt-br/academic/courses/escolainverno'
     sync_dirs(hl_escola, qs_escola)
     print('✅ Notas da Escola de Inverno sincronizadas com sucesso!')
 
     print('\n=== 🔄 SINCRONIZANDO NOTAS DO COFRE (Mídia) PARA O QUARTZ-SITE ===')
     hl_media = '/home/pedro/hardcore-life/03-midia'
-    qs_media = '/home/pedro/Repositorios/pessoal/quartz-site/content/pt-br/media'
+    qs_media = '/home/pedro/Repositorios/01-projetos/pessoal/quartz-site/content/pt-br/media'
     sync_dirs(hl_media, qs_media)
 
     print('\n=== 🔄 SINCRONIZANDO NOTAS DO COFRE (Projetos) PARA O QUARTZ-SITE ===')
     hl_proj = '/home/pedro/hardcore-life/01-projetos/site-publico'
-    qs_proj = '/home/pedro/Repositorios/pessoal/quartz-site/content/pt-br/projects'
+    qs_proj = '/home/pedro/Repositorios/01-projetos/pessoal/quartz-site/content/pt-br/projects'
     sync_dirs(hl_proj, qs_proj)
 
     print('\n=== 🔄 SINCRONIZANDO NOTAS DO COFRE (Pesquisas) PARA O QUARTZ-SITE ===')
     hl_notes = '/home/pedro/hardcore-life/04-recursos/02-areas/academico/pesquisas/deteccao-de-anomalias-em-estrelas-da-via-lactea-2025/anomaly-detection/papers/notes'
-    qs_articles = '/home/pedro/Repositorios/pessoal/quartz-site/content/pt-br/research/anomaly-detection/articles'
+    qs_articles = '/home/pedro/Repositorios/01-projetos/pessoal/quartz-site/content/pt-br/research/anomaly-detection/articles'
     if os.path.exists(hl_notes):
         sync_dirs(hl_notes, qs_articles)
         print('✅ Artigos de Anomaly Detection sincronizados com sucesso!')
 
     hl_jc = '/home/pedro/hardcore-life/02-areas/academico/pesquisas/journal-clubs'
-    qs_jc = '/home/pedro/Repositorios/pessoal/quartz-site/content/pt-br/research/journal-clubs'
+    qs_jc = '/home/pedro/Repositorios/01-projetos/pessoal/quartz-site/content/pt-br/research/journal-clubs'
     if os.path.exists(hl_jc):
         sync_dirs(hl_jc, qs_jc)
 
     print('\n=== 🔄 SINCRONIZANDO MATERIAIS DE JOURNAL CLUBS PARA ASSETS ===')
     for club in ['mwbr', 'engcomp']:
         hl_mat = f'/home/pedro/hardcore-life/04-recursos/02-areas/academico/pesquisas/journal-clubs/{club}'
-        qs_mat = f'/home/pedro/Repositorios/pessoal/quartz-site/content/resource/areas/academico/journal-clubs/{club}'
+        qs_mat = f'/home/pedro/Repositorios/01-projetos/pessoal/quartz-site/content/resource/areas/academico/journal-clubs/{club}'
         if os.path.exists(hl_mat):
             os.makedirs(qs_mat, exist_ok=True)
             for item in os.listdir(hl_mat):
@@ -827,32 +827,32 @@ if __name__ == '__main__':
 
     print('\n=== 🔄 SINCRONIZANDO NOTAS DO COFRE (Cursos & Recursos) PARA O QUARTZ-SITE ===')
     hl_curso_on = '/home/pedro/hardcore-life/02-areas/academico/cursos/curso-on'
-    qs_curso_on = '/home/pedro/Repositorios/pessoal/quartz-site/content/pt-br/academic/courses/curso-on'
+    qs_curso_on = '/home/pedro/Repositorios/01-projetos/pessoal/quartz-site/content/pt-br/academic/courses/curso-on'
     if os.path.exists(hl_curso_on):
         sync_dirs(hl_curso_on, qs_curso_on)
 
     hl_latex = '/home/pedro/hardcore-life/04-recursos/02-areas/academico/cursos/latex-e-escrita-cientifica'
-    qs_latex = '/home/pedro/Repositorios/pessoal/quartz-site/content/pt-br/academic/courses/latex'
+    qs_latex = '/home/pedro/Repositorios/01-projetos/pessoal/quartz-site/content/pt-br/academic/courses/latex'
     if os.path.exists(hl_latex):
         sync_dirs(hl_latex, qs_latex)
 
     hl_comp = '/home/pedro/hardcore-life/04-recursos/computacao'
-    qs_comp = '/home/pedro/Repositorios/pessoal/quartz-site/content/pt-br/academic/computing'
+    qs_comp = '/home/pedro/Repositorios/01-projetos/pessoal/quartz-site/content/pt-br/academic/computing'
     if os.path.exists(hl_comp):
         sync_dirs(hl_comp, qs_comp)
 
     hl_idiomas = '/home/pedro/hardcore-life/02-areas/academico/idiomas'
-    qs_idiomas = '/home/pedro/Repositorios/pessoal/quartz-site/content/pt-br/academic/languages'
+    qs_idiomas = '/home/pedro/Repositorios/01-projetos/pessoal/quartz-site/content/pt-br/academic/languages'
     if os.path.exists(hl_idiomas):
         sync_dirs(hl_idiomas, qs_idiomas)
 
     print('\n=== 🔄 SINCRONIZANDO PASTA SOBRE MIM PARA O QUARTZ-SITE ===')
     hl_sobre_dir = '/home/pedro/hardcore-life/02-areas/pessoal/sobre-mim'
-    qs_sobre_dir = '/home/pedro/Repositorios/pessoal/quartz-site/content/pt-br/about-me'
+    qs_sobre_dir = '/home/pedro/Repositorios/01-projetos/pessoal/quartz-site/content/pt-br/about-me'
     if os.path.exists(hl_sobre_dir):
         sync_dirs(hl_sobre_dir, qs_sobre_dir)
         hl_sobre_index = os.path.join(hl_sobre_dir, 'index.md')
-        qs_ptbr_index = '/home/pedro/Repositorios/pessoal/quartz-site/content/pt-br/index.md'
+        qs_ptbr_index = '/home/pedro/Repositorios/01-projetos/pessoal/quartz-site/content/pt-br/index.md'
         if os.path.exists(hl_sobre_index):
             shutil.copy2(hl_sobre_index, qs_ptbr_index)
             transform_markdown_file(qs_ptbr_index)
@@ -860,10 +860,10 @@ if __name__ == '__main__':
 
     # Clean up unneeded files and directories
     redundant_paths = [
-        '/home/pedro/Repositorios/pessoal/quartz-site/content/pt-br/mapa',
-        '/home/pedro/Repositorios/pessoal/quartz-site/content/pt-br/about-me.md',
-        '/home/pedro/Repositorios/pessoal/quartz-site/content/pt-br/canvas.md',
-        '/home/pedro/Repositorios/pessoal/quartz-site/content/pt-br/canvas'
+        '/home/pedro/Repositorios/01-projetos/pessoal/quartz-site/content/pt-br/mapa',
+        '/home/pedro/Repositorios/01-projetos/pessoal/quartz-site/content/pt-br/about-me.md',
+        '/home/pedro/Repositorios/01-projetos/pessoal/quartz-site/content/pt-br/canvas.md',
+        '/home/pedro/Repositorios/01-projetos/pessoal/quartz-site/content/pt-br/canvas'
     ]
     for r_path in redundant_paths:
         if os.path.isdir(r_path):

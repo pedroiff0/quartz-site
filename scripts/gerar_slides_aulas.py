@@ -150,7 +150,7 @@ def main():
     base_lib = os.path.join(root_repo, "content/resource/areas/academico/biblioteca", args.slug)
     cls_src_dir = os.path.join(root_repo, "content/assets/modelos_slides/if-beamer") # ou repositório do Pedro se local
     if not os.path.exists(cls_src_dir):
-        cls_src_dir = "/home/pedro/Repositorios/academicos/modelos/slides/modelo_slides"
+        cls_src_dir = "/home/pedro/Repositorios/08-arquivos/modelos/slides/modelo_slides"
 
     out_latex = os.path.join(base_lib, "slides-latex")
     out_pptx = os.path.join(base_lib, "slides-pptx")

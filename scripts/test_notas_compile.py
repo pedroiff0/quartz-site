@@ -3,7 +3,7 @@ sys.path.append('.')
 from scripts.gerar_slides_e_notas import gerar_tex_notas_100_latex_institucional, generate_qr_transparent
 
 tex = gerar_tex_notas_100_latex_institucional(9, 'Aula 9', 'Sub')
-cls_dir = '/home/pedro/Repositorios/latex/modelos/slide-mostra'
+cls_dir = '/home/pedro/Repositorios/08-arquivos/latex-modelos/slide-mostra'
 with tempfile.TemporaryDirectory() as tmp_dir:
     tex_path = os.path.join(tmp_dir, "documento.tex")
     with open(tex_path, "w", encoding='utf-8') as f: f.write(tex)

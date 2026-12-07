@@ -7,7 +7,7 @@ with open('scripts/gerar_slides_e_notas.py', 'r', encoding='utf-8') as f:
 extract_func = """
 import glob
 def extract_slides_from_md(num_str):
-    pattern = f"/home/pedro/Repositorios/pessoal/quartz-site/content/pt-br/academic/courses/latex/aula-{num_str}-*.md"
+    pattern = f"/home/pedro/Repositorios/01-projetos/pessoal/quartz-site/content/pt-br/academic/courses/latex/aula-{num_str}-*.md"
     files = glob.glob(pattern)
     if not files: return [{"title": "Conteúdo indisponível", "items": ["Arquivo MD não encontrado."]}]
     with open(files[0], 'r', encoding='utf-8') as f: content = f.read()
