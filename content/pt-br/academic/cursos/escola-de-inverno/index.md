@@ -6,7 +6,7 @@ discipline: Resumo Geral
 content: Panorama de tudo o que foi visto na Escola de Inverno do Observatório Nacional (ON) 2026
 instructor:
 created: 2026-07-22 13:34
-modified: 2026-12-06T20:05:47-03:00
+modified: 2026-12-10T20:03:08-03:00
 tags:
   - escola-de-inverno-on
   - resumo
@@ -121,12 +121,12 @@ O Sistema Solar se formou a partir do colapso gravitacional de uma nuvem molecul
 ---
 
 ## Notas completas
-- 260720-Aglomerados-Aula01
-- 260720-Arqueologia-Galactica-Aula01
-- 260721-Computacao-Aula01
-- 260721-Cosmologia-Aula01
-- 260720-Neutrinos
-- 260720-Planetaria-Aula01 · 260721-Planetaria-Aula02
+- aglomerados-aula-01
+- arqgal-aula-01
+- computacao-aula-01
+- cosmologia-aula-01
+- palestra-neutrinos
+- planetaria-aula-01 · planetaria-aula-02
 
 > [!note] Próximos passos
 > Este resumo e as notas de aula serão atualizados conforme novas aulas acontecem e conforme os **PDFs oficiais das aulas** ficarem disponíveis — o que deve permitir preencher os pontos ainda marcados como "a preencher" e corrigir/expandir qualquer detalhe.
