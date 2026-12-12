@@ -62,7 +62,7 @@ resource-sync: false
 > - [[pt-br/academic/engenharia-computacao/7-periodo/redes-de-computadores-i|CSECBJI.55 - Redes de Computadores I]]
 > - [[pt-br/academic/engenharia-computacao/7-periodo/sistemas-operacionais-i|CSECBJI.56 - Sistemas Operacionais I]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/eletivas/computacao-paralela-e-distribuida|CSECBJI.87 - Computação Paralela e Distribuída]]
 
 > [!tip]  Conteúdo Programático

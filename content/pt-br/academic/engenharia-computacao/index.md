@@ -350,7 +350,7 @@ flowchart TD
         AED2 --> PAA["Projeto e Análise de Algoritmos (5ºP)"]
         MDISC["Matemática Discreta (2ºP)"] --> PAA
         PAA --> IA["Inteligência Artificial (Eletiva)"]
-        
+
         ATP --> PLP["Paradigmas de Linguagens (5ºP)"]
         ATP & PLP --> POO1["Programação OO I (6ºP)"]
         POO1 --> POO2["Programação OO II (7ºP)"]

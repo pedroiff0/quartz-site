@@ -61,7 +61,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - [[pt-br/academic/engenharia-computacao/5-periodo/modelagem-de-dados|CSECBJI.35 - Modelagem de Dados]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - *Esta disciplina não tranca nenhuma outra disciplina posterior.*
 
 > [!tip]  Conteúdo Programático

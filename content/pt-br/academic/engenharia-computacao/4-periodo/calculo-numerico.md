@@ -62,7 +62,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - [[pt-br/academic/engenharia-computacao/2-periodo/algoritmos-e-tecnicas-de-programacao|CSECBJI.13 - Algoritmos e Técnicas de Programação]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - *Esta disciplina não tranca nenhuma outra disciplina posterior.*
 
 > [!tip]  Conteúdo Programático

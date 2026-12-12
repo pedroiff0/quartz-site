@@ -62,7 +62,7 @@ resource-sync: false
 > - [[pt-br/academic/engenharia-computacao/7-periodo/organizacao-de-computadores|CSECBJI.52 - Organização de Computadores]]
 > - [[pt-br/academic/engenharia-computacao/7-periodo/sistemas-digitais|CSECBJI.53 - Sistemas Digitais]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - *Esta disciplina não tranca nenhuma outra disciplina posterior.*
 
 > [!tip]  Conteúdo Programático

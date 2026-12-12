@@ -62,7 +62,7 @@ resource-sync: false
 > - [[pt-br/academic/engenharia-computacao/1-periodo/calculo-i|CSECBJI.4 - Cálculo I]]
 > - [[pt-br/academic/engenharia-computacao/1-periodo/algebra-linear-e-geometria-analitica-i|CSECBJI.5 - Álgebra Linear e Geometria Analítica I]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/3-periodo/fisica-ii|CSECBJI.19 - Física II]]
 > - [[pt-br/academic/engenharia-computacao/3-periodo/mecanica-dos-solidos|CSECBJI.21 - Mecânica dos Sólidos]]
 

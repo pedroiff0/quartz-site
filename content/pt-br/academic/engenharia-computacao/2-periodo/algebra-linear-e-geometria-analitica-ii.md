@@ -61,7 +61,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - [[pt-br/academic/engenharia-computacao/1-periodo/algebra-linear-e-geometria-analitica-i|CSECBJI.5 - Álgebra Linear e Geometria Analítica I]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/eletivas/computacao-grafica|CSECBJI.77 - Computação Gráfica]]
 > - [[pt-br/academic/engenharia-computacao/eletivas/modelagem-ambiental|CSECBJI.85 - Modelagem Ambiental]]
 > - [[pt-br/academic/engenharia-computacao/eletivas/pesquisa-operacional-i|CSECBJI.88 - Pesquisa Operacional I]]

@@ -62,7 +62,7 @@ resource-sync: false
 > - [[pt-br/academic/engenharia-computacao/4-periodo/calculo-iv|CSECBJI.31 - Cálculo IV]]
 > - [[pt-br/academic/engenharia-computacao/6-periodo/comunicacao-de-dados|CSECBJI.47 - Comunicação de Dados]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - *Esta disciplina não tranca nenhuma outra disciplina posterior.*
 
 > [!tip]  Conteúdo Programático

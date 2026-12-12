@@ -61,7 +61,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - [[pt-br/academic/engenharia-computacao/7-periodo/redes-de-computadores-i|CSECBJI.55 - Redes de Computadores I]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - *Esta disciplina não tranca nenhuma outra disciplina posterior.*
 
 > [!tip]  Conteúdo Programático

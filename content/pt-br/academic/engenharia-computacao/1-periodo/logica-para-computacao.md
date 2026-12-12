@@ -62,7 +62,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - *Nenhum pré-requisito exigido (disciplina de entrada).*
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/2-periodo/matematica-discreta|CSECBJI.14 - Matemática Discreta]]
 > - [[pt-br/academic/engenharia-computacao/5-periodo/modelagem-de-dados|CSECBJI.35 - Modelagem de Dados]]
 > - [[pt-br/academic/engenharia-computacao/6-periodo/eletronica-digital|CSECBJI.46 - Eletrônica Digital]]

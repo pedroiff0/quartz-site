@@ -62,7 +62,7 @@ resource-sync: false
 > - [[pt-br/academic/engenharia-computacao/2-periodo/algebra-linear-e-geometria-analitica-ii|CSECBJI.10 - Álgebra Linear e Geometria Analítica II]]
 > - [[pt-br/academic/engenharia-computacao/4-periodo/algoritmos-e-estruturas-de-dados-ii|CSECBJI.30 - Algoritmos e Estruturas de Dados II]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/eletivas/processamento-de-imagens|CSECBJI.78 - Processamento de Imagens]]
 
 > [!tip]  Conteúdo Programático

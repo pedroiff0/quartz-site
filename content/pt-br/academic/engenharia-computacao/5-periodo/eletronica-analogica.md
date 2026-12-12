@@ -61,7 +61,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - [[pt-br/academic/engenharia-computacao/4-periodo/fisica-iii|CSECBJI.26 - Física III]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/6-periodo/eletronica-digital|CSECBJI.46 - Eletrônica Digital]]
 
 > [!tip]  Conteúdo Programático

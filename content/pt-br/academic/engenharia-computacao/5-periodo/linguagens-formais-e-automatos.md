@@ -63,7 +63,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - [[pt-br/academic/engenharia-computacao/2-periodo/matematica-discreta|CSECBJI.14 - Matemática Discreta]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/6-periodo/compiladores|CSECBJI.48 - Compiladores]]
 
 > [!tip]  Conteúdo Programático

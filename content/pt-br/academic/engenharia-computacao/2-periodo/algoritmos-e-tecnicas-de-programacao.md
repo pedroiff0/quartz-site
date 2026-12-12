@@ -66,7 +66,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - *Nenhum pré-requisito exigido (disciplina de entrada).*
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/3-periodo/algoritmos-e-estruturas-de-dados-i|CSECBJI.22 - Algoritmos e Estruturas de Dados I]]
 > - [[pt-br/academic/engenharia-computacao/4-periodo/calculo-numerico|CSECBJI.25 - Cálculo Numérico]]
 > - [[pt-br/academic/engenharia-computacao/5-periodo/paradigmas-de-linguagem-de-programacao|CSECBJI.38 - Paradigmas de Linguagem de Programação]]

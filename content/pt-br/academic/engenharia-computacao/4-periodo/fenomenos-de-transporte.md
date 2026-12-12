@@ -62,7 +62,7 @@ resource-sync: false
 > - [[pt-br/academic/engenharia-computacao/1-periodo/calculo-i|CSECBJI.4 - Cálculo I]]
 > - [[pt-br/academic/engenharia-computacao/3-periodo/fisica-ii|CSECBJI.19 - Física II]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - *Esta disciplina não tranca nenhuma outra disciplina posterior.*
 
 > [!tip]  Conteúdo Programático

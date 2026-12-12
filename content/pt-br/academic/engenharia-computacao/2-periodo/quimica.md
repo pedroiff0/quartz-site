@@ -61,7 +61,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - *Nenhum pré-requisito exigido (disciplina de entrada).*
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - CSECBJI.23 - Introdução à Ciência dos Materiais
 
 > [!tip]  Conteúdo Programático

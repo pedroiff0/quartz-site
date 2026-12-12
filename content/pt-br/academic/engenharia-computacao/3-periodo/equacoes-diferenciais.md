@@ -63,7 +63,7 @@ resource-sync: false
 > - [[pt-br/academic/engenharia-computacao/1-periodo/calculo-i|CSECBJI.4 - Cálculo I]]
 > - [[pt-br/academic/engenharia-computacao/1-periodo/algebra-linear-e-geometria-analitica-i|CSECBJI.5 - Álgebra Linear e Geometria Analítica I]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/eletivas/modelagem-ambiental|CSECBJI.85 - Modelagem Ambiental]]
 
 > [!tip]  Conteúdo Programático

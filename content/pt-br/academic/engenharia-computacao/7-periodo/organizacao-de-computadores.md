@@ -61,7 +61,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - CSECBJI.1 - Fundamentos de Computação
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/8-periodo/arquitetura-de-computadores|CSECBJI.61 - Arquitetura de Computadores]]
 > - [[pt-br/academic/engenharia-computacao/8-periodo/microcontroladores|CSECBJI.62 - Microcontroladores]]
 

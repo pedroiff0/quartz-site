@@ -65,7 +65,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - [[pt-br/academic/engenharia-computacao/3-periodo/calculo-iii|CSECBJI.17 - Cálculo III]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/eletivas/processamento-de-sinais|CSECBJI.83 - Processamento de Sinais]]
 
 > [!tip]  Conteúdo Programático

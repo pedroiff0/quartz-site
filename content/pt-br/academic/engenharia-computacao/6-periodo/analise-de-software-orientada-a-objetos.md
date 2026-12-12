@@ -63,7 +63,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - [[pt-br/academic/engenharia-computacao/5-periodo/engenharia-de-software|CSECBJI.36 - Engenharia de Software]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/7-periodo/projeto-de-software-orientado-a-objetos|CSECBJI.50 - Projeto de Software Orientado a Objetos]]
 
 > [!tip]  Conteúdo Programático

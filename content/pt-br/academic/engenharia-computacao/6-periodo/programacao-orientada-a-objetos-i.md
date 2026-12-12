@@ -66,7 +66,7 @@ resource-sync: false
 > - [[pt-br/academic/engenharia-computacao/2-periodo/algoritmos-e-tecnicas-de-programacao|CSECBJI.13 - Algoritmos e Técnicas de Programação]]
 > - [[pt-br/academic/engenharia-computacao/5-periodo/paradigmas-de-linguagem-de-programacao|CSECBJI.38 - Paradigmas de Linguagem de Programação]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/7-periodo/programacao-orientada-a-objetos-ii|CSECBJI.51 - Programação Orientada a Objetos II]]
 
 > [!tip]  Conteúdo Programático

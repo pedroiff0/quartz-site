@@ -64,7 +64,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - CSECBJI.9 - Cálculo II
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/4-periodo/fisica-iii|CSECBJI.26 - Física III]]
 > - [[pt-br/academic/engenharia-computacao/4-periodo/calculo-iv|CSECBJI.31 - Cálculo IV]]
 

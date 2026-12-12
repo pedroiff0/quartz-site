@@ -61,7 +61,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - [[pt-br/academic/engenharia-computacao/8-periodo/metodologia-cientifica-e-tecnologica|CSECBJI.64 - Metodologia Científica e Tecnológica]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/10-periodo/projeto-final-de-curso-ii|CSECBJI.74 - Projeto Final de Curso II]]
 
 > [!tip]  Conteúdo Programático

@@ -2,7 +2,7 @@
 publish: true
 title: XLIX RASAB
 created: 2026-07-18T13:34:00-03:00
-modified: 2026-12-06T20:04:13-03:00
+modified: 2026-12-11T15:13:23-03:00
 tags:
   - midia
   - evento
@@ -359,8 +359,8 @@ Each row is a session with the 10-minute talks; "In my agenda" counts mine. Titl
 ### Ideas, questions and to-dos
 
 > [!todo] Heading home
-> - [ ] 
-> - [ ] 
+> - [ ]
+> - [ ]
 
 ## Material presented
 

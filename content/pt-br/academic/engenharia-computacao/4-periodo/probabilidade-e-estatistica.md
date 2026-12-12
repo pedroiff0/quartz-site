@@ -61,7 +61,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - *Nenhum pré-requisito exigido (disciplina de entrada).*
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/5-periodo/avaliacao-e-desempenho-de-sistemas|CSECBJI.41 - Avaliação e Desempenho de Sistemas]]
 
 > [!tip]  Conteúdo Programático

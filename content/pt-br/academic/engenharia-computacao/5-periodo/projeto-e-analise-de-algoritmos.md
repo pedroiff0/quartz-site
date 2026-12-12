@@ -62,7 +62,7 @@ resource-sync: false
 > - [[pt-br/academic/engenharia-computacao/2-periodo/matematica-discreta|CSECBJI.14 - Matemática Discreta]]
 > - [[pt-br/academic/engenharia-computacao/4-periodo/algoritmos-e-estruturas-de-dados-ii|CSECBJI.30 - Algoritmos e Estruturas de Dados II]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/eletivas/geoprocessamento|CSECBJI.84 - Geoprocessamento]]
 > - [[pt-br/academic/engenharia-computacao/eletivas/inteligencia-artificial|CSECBJI.90 - Inteligência Artificial]]
 

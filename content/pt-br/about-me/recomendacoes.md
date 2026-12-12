@@ -2,7 +2,7 @@
 publish: true
 title: Recomendações
 created: '2026-09-07T16:47:01-03:00'
-modified: 2026-12-06T20:04:13-03:00
+modified: 2026-12-11T15:13:23-03:00
 tags:
   - pessoal
 icon: lucide-user
@@ -64,4 +64,4 @@ resource-sync: false
 - **VS Code**: Editor principal de código e desenvolvimento
 - **Claude**: Agente de IA
 - **Antigravity**: Agente de IA
-- 
+-

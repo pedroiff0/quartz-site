@@ -61,7 +61,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - [[pt-br/academic/engenharia-computacao/7-periodo/organizacao-de-computadores|CSECBJI.52 - Organização de Computadores]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/9-periodo/sistemas-embarcados|CSECBJI.70 - Sistemas Embarcados]]
 
 > [!tip]  Conteúdo Programático

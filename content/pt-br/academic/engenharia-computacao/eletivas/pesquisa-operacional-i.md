@@ -61,7 +61,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - [[pt-br/academic/engenharia-computacao/2-periodo/algebra-linear-e-geometria-analitica-ii|CSECBJI.10 - Álgebra Linear e Geometria Analítica II]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/eletivas/pesquisa-operacional-ii|CSECBJI.89 - Pesquisa Operacional II]]
 
 > [!tip]  Conteúdo Programático

@@ -64,7 +64,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - [[pt-br/academic/engenharia-computacao/6-periodo/comunicacao-de-dados|CSECBJI.47 - Comunicação de Dados]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/8-periodo/redes-de-computadores-ii|CSECBJI.59 - Redes de Computadores II]]
 > - [[pt-br/academic/engenharia-computacao/eletivas/algoritmos-distribuidos|CSECBJI.86 - Algoritmos Distribuídos]]
 > - [[pt-br/academic/engenharia-computacao/9-periodo/sistemas-distribuidos|CSECBJI.71 - Sistemas Distribuídos]]

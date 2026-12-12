@@ -62,7 +62,7 @@ resource-sync: false
 > - [[pt-br/academic/engenharia-computacao/3-periodo/calculo-iii|CSECBJI.17 - Cálculo III]]
 > - [[pt-br/academic/engenharia-computacao/3-periodo/fisica-ii|CSECBJI.19 - Física II]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/5-periodo/eletricidade-aplicada|CSECBJI.33 - Eletricidade Aplicada]]
 > - [[pt-br/academic/engenharia-computacao/5-periodo/eletronica-analogica|CSECBJI.37 - Eletrônica Analógica]]
 

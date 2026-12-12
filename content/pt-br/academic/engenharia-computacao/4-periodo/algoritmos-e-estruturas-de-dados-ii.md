@@ -62,7 +62,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - [[pt-br/academic/engenharia-computacao/3-periodo/algoritmos-e-estruturas-de-dados-i|CSECBJI.22 - Algoritmos e Estruturas de Dados I]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/5-periodo/projeto-e-analise-de-algoritmos|CSECBJI.34 - Projeto e Análise de Algoritmos]]
 > - [[pt-br/academic/engenharia-computacao/eletivas/computacao-grafica|CSECBJI.77 - Computação Gráfica]]
 

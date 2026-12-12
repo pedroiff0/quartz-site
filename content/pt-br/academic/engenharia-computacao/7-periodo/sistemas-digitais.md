@@ -64,7 +64,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - [[pt-br/academic/engenharia-computacao/6-periodo/eletronica-digital|CSECBJI.46 - Eletrônica Digital]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/8-periodo/arquitetura-de-computadores|CSECBJI.61 - Arquitetura de Computadores]]
 
 > [!tip]  Conteúdo Programático

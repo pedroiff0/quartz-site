@@ -2,7 +2,7 @@
 publish: true
 title: LaTeX & Escrita Acadêmica
 created: '2026-08-04T13:34:00-03:00'
-modified: 2026-12-06T20:04:13-03:00
+modified: 2026-12-11T15:13:23-03:00
 tags:
   - latex
   - escrita-academica
@@ -398,11 +398,11 @@ Navegue diretamente pelas notas de aula e apresentações através do carrossel 
 
 > [!tip] Distribuição de Pesos nos Bimestres
 > - ** Período Letivo:** 24/08/2026 a 20/12/2026 | ** Terças-feiras, 14h30 - 17h30** (IFF — Campus Bom Jesus do Itabapoana)
-> - ** 1º Bimestre (Metodologia e Normalização ABNT — Aulas 01 a 10):**  
->   - **60%** — Trabalho Prático de Escrita (Lacuna de Pesquisa, PRISMA 2020 e Estrutura ABNT NBR 14724).  
+> - ** 1º Bimestre (Metodologia e Normalização ABNT — Aulas 01 a 10):**
+>   - **60%** — Trabalho Prático de Escrita (Lacuna de Pesquisa, PRISMA 2020 e Estrutura ABNT NBR 14724).
 >   - **40%** — Avaliação Prática em Laboratório (Citações NBR 10520:2023, Referências NBR 6023 e Tabelas IBGE 1993).
-> - ** 2º Bimestre (Engenharia TeX e Automação ReLaTeX — Aulas 11 a 20):**  
->   - **80%** — Projeto Customizado em LaTeX (Monografia/Projeto em `ifftese.cls`, macros `.sty`, `booktabs` e `TikZ`).  
+> - ** 2º Bimestre (Engenharia TeX e Automação ReLaTeX — Aulas 11 a 20):**
+>   - **80%** — Projeto Customizado em LaTeX (Monografia/Projeto em `ifftese.cls`, macros `.sty`, `booktabs` e `TikZ`).
 >   - **20%** — Avaliação Prática em Laboratório (Resolução de erros de compilação e gestão bibliográfica com Biber).
 
 ---

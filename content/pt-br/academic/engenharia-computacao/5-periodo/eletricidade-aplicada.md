@@ -61,7 +61,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - [[pt-br/academic/engenharia-computacao/4-periodo/fisica-iii|CSECBJI.26 - Física III]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/eletivas/energia-e-eficiencia-energetica|CSECBJI.82 - Energia e Eficiência Energética]]
 
 > [!tip]  Conteúdo Programático

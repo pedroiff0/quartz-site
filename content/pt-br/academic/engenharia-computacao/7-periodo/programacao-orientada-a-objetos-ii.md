@@ -61,7 +61,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - [[pt-br/academic/engenharia-computacao/6-periodo/programacao-orientada-a-objetos-i|CSECBJI.45 - Programação Orientada a Objetos I]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/eletivas/desenvolvimento-web|CSECBJI.79 - Desenvolvimento Web]]
 
 > [!tip]  Conteúdo Programático

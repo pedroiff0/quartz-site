@@ -64,7 +64,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - *Nenhum pré-requisito exigido (disciplina de entrada).*
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/2-periodo/fisica-i|CSECBJI.11 - Física I]]
 > - CSECBJI.9 - Cálculo II
 > - [[pt-br/academic/engenharia-computacao/3-periodo/equacoes-diferenciais|CSECBJI.18 - Equações Diferenciais]]

@@ -7,7 +7,7 @@ aliases:
   - Início
   - sobre-mim
 created: '2026-07-18T20:34:00-03:00'
-modified: 2026-11-10T12:03:46-03:00
+modified: 2026-12-11T15:13:23-03:00
 tags:
   - pessoal
   - sobre-mim
@@ -25,7 +25,7 @@ resource-sync: true
 > Estudante de Engenharia de Computação no Instituto Federal Fluminense (IFF) e pesquisador em métodos computacionais aplicados à astrofísica e arqueologia galáctica.
 
 > [!info] Bem-vindo(a)!
-> Esta é sua página de partida! Aqui você encontra tudo que precisa saber para conhecer minha jornada, pesquisas e trabalhos. Leia na ordem sugerida para ter a melhor experiência possível. 
+> Esta é sua página de partida! Aqui você encontra tudo que precisa saber para conhecer minha jornada, pesquisas e trabalhos. Leia na ordem sugerida para ter a melhor experiência possível.
 
 > [!abstract] Conheça também o meu portfólio
 > Se você veio do meu **[portfólio de projetos](https://portfolio.phrandrade.com/)** (ou quer uma visão rápida de tudo que construí), lá estão todos os meus repositórios do GitHub — públicos e privados — com um *short brief* de cada um, além das bolsas de pesquisa e dos contatos reunidos numa página só. Este site aqui é o conteúdo mais completo (pesquisa, disciplinas, mídia e blog).

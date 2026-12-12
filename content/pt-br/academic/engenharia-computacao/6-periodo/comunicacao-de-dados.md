@@ -62,7 +62,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - *Nenhum pré-requisito exigido (disciplina de entrada).*
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/7-periodo/redes-de-computadores-i|CSECBJI.55 - Redes de Computadores I]]
 > - [[pt-br/academic/engenharia-computacao/eletivas/processamento-de-sinais|CSECBJI.83 - Processamento de Sinais]]
 

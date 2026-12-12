@@ -62,7 +62,7 @@ resource-sync: false
 > - [[pt-br/academic/engenharia-computacao/2-periodo/algebra-linear-e-geometria-analitica-ii|CSECBJI.10 - Álgebra Linear e Geometria Analítica II]]
 > - [[pt-br/academic/engenharia-computacao/3-periodo/equacoes-diferenciais|CSECBJI.18 - Equações Diferenciais]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - *Esta disciplina não tranca nenhuma outra disciplina posterior.*
 
 > [!tip]  Conteúdo Programático

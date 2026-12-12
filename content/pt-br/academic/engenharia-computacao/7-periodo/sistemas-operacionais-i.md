@@ -61,7 +61,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - CSECBJI.1 - Fundamentos de Computação
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/8-periodo/sistemas-operacionais-ii|CSECBJI.63 - Sistemas Operacionais II]]
 > - [[pt-br/academic/engenharia-computacao/eletivas/algoritmos-distribuidos|CSECBJI.86 - Algoritmos Distribuídos]]
 > - [[pt-br/academic/engenharia-computacao/9-periodo/sistemas-distribuidos|CSECBJI.71 - Sistemas Distribuídos]]

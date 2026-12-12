@@ -68,7 +68,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - *Nenhum pré-requisito exigido (disciplina de entrada).*
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/6-periodo/analise-de-software-orientada-a-objetos|CSECBJI.42 - Análise de Software Orientada a Objetos]]
 
 > [!tip]  Conteúdo Programático

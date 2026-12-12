@@ -61,7 +61,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - [[pt-br/academic/engenharia-computacao/1-periodo/logica-para-computacao|CSECBJI.3 - Lógica para Computação]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/5-periodo/projeto-e-analise-de-algoritmos|CSECBJI.34 - Projeto e Análise de Algoritmos]]
 > - [[pt-br/academic/engenharia-computacao/5-periodo/linguagens-formais-e-automatos|CSECBJI.40 - Linguagens Formais e Autômatos]]
 

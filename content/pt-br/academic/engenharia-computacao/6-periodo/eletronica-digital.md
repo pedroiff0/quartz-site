@@ -64,7 +64,7 @@ resource-sync: false
 > - [[pt-br/academic/engenharia-computacao/1-periodo/logica-para-computacao|CSECBJI.3 - Lógica para Computação]]
 > - [[pt-br/academic/engenharia-computacao/5-periodo/eletronica-analogica|CSECBJI.37 - Eletrônica Analógica]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/7-periodo/sistemas-digitais|CSECBJI.53 - Sistemas Digitais]]
 
 > [!tip]  Conteúdo Programático
@@ -106,7 +106,7 @@ resource-sync: false
 > 3. PEDRONI, V. Eletrônica Digital Moderna e VHDL: Princípios Digitais, Eletrônica Digital, Projeto Digital, Microeletrônica e VHDL. São Paulo: Elsevier, 2010.
 > 4. PIMENTA, T. C. Circuitos Digitais: Análise e Síntese Lógica e Aplicações em FPGA. São Paulo: Elsevier,
 > 5. SZAJNBERG, M. Eletrônica Digital: Teoria, Componentes e Aplicações. Rio de janeiro: LTC, 2014.
-> 
+>
 
 ## Anotações e Arquivos Didáticos
 - **Anotações Eletrônica Digital**

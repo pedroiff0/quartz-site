@@ -2,7 +2,7 @@
 publish: true
 title: 78ª SBPC
 created: '2026-07-18T13:34:00-03:00'
-modified: 2026-12-06T20:04:13-03:00
+modified: 2026-12-11T15:13:23-03:00
 tags:
   - midia
 cssclasses:
@@ -80,7 +80,7 @@ Além da apresentação do pôster, participei ativamente das atividades e expos
 
 > [!note]- Banner apresentado
 > aaa
-> 
+>
 
 ## Referências e correlatos
 

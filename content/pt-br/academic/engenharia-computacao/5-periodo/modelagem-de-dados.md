@@ -63,7 +63,7 @@ resource-sync: false
 > [!warning]  Pré-requisitos
 > - [[pt-br/academic/engenharia-computacao/1-periodo/logica-para-computacao|CSECBJI.3 - Lógica para Computação]]
 
-> [!warning] Dependências Curriculares 
+> [!warning] Dependências Curriculares
 > - [[pt-br/academic/engenharia-computacao/6-periodo/banco-de-dados|CSECBJI.44 - Banco de Dados]]
 
 > [!tip]  Conteúdo Programático
