@@ -16,7 +16,7 @@
 
 set -euo pipefail
 
-SRC="/home/pedro/Documentos/hardcore-life/05 - Recursos/Livros e Apostilas"
+SRC="/home/pedro/hardcore-life/05 - Recursos/Livros e Apostilas"
 DST="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)/content/assets/biblioteca"
 
 copy() { # copy "origem relativa" area destino.pdf

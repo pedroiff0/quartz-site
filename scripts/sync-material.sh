@@ -20,7 +20,7 @@
 
 set -euo pipefail
 
-VAULT_ROOT="/home/pedro/Documentos/hardcore-life"
+VAULT_ROOT="/home/pedro/hardcore-life"
 SITE_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 DEST_BASE="$SITE_ROOT/content/assets/computacao"
 

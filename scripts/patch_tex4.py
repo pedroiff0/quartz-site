@@ -93,7 +93,7 @@ new_copy = r"""        logo_src = logo_dark if is_dark else logo_light
         elif os.path.exists("/home/pedro/Downloads/_cosmic_assets/iff/iffbomjesusvert-1.png"):
             shutil.copy2("/home/pedro/Downloads/_cosmic_assets/iff/iffbomjesusvert-1.png", os.path.join(img_dir, "logoiff.png"))
             
-        noite_src = "/home/pedro/Documentos/pesquisa/midias/noite_estrelada_original.jpg"
+        noite_src = "/home/pedro/Documents/pesquisa/midias/noite_estrelada_original.jpg"
         if os.path.exists(noite_src):
             shutil.copy2(noite_src, os.path.join(img_dir, "noite_estrelada.jpg"))
         else:

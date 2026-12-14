@@ -696,7 +696,7 @@ def compilar_pdf(tex_code, output_pdf_path, cls_dir=None, is_dark=False, url_qr=
         elif os.path.exists("/home/pedro/Downloads/_cosmic_assets/iff/iffbomjesusvert-1.png"):
             shutil.copy2("/home/pedro/Downloads/_cosmic_assets/iff/iffbomjesusvert-1.png", os.path.join(img_dir, "logoiff.png"))
             
-        noite_src = "/home/pedro/Documentos/pesquisa/midias/noite_estrelada_original.jpg"
+        noite_src = "/home/pedro/Documents/pesquisa/midias/noite_estrelada_original.jpg"
         if os.path.exists(noite_src):
             shutil.copy2(noite_src, os.path.join(img_dir, "noite_estrelada.jpg"))
         else:
